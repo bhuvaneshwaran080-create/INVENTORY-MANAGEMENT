@@ -165,10 +165,10 @@ void deleting_item(struct components *item)
 
 int main()
 {
-    struct supervisor users[10]={{"bhuvi","0000"}};
+    struct supervisor users[10]={{"bhuvi","0786"}};
     int supervisor_count=1;
 
-    struct employee datas[25]={{"vasanth","007","Service Engineer","deva","7777"}};
+    struct employee datas[25]={{"vasanth","2541","Service Engineer","deva","3011"}};
     int employee_count=1;
 
     struct components items[10]={{"resistor","R01",3.0,50,2.0},
@@ -651,3 +651,4 @@ int main()
 
     return 0;
 }
+
